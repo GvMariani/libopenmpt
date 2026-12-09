@@ -1,0 +1,9 @@
+diff -rupN libopenmpt-0.8.10+release.autotools.old/configure.ac libopenmpt-0.8.10+release.autotools/configure.ac
+--- libopenmpt-0.8.10+release.autotools.old/configure.ac	2026-10-31 22:31:00.000000000 +0100
++++ libopenmpt-0.8.10+release.autotools/configure.ac	2026-12-09 17:14:49.690254330 +0100
+@@ -1,4 +1,4 @@
+-AC_INIT([libopenmpt], [0.8.10+release.autotools], [https://bugs.openmpt.org/], [libopenmpt], [https://lib.openmpt.org/])
++AC_INIT([libopenmpt], [0.8.10], [https://bugs.openmpt.org/], [libopenmpt], [https://lib.openmpt.org/])
+ AC_PREREQ([2.69])
+ # we do want 2.70, but distributions are not ready yet
+ #AC_PREREQ([2.70])

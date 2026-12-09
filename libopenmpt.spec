@@ -4,35 +4,35 @@
 
 Summary:	A C/C++ library to decode tracker music module (MOD) files
 Name:	libopenmpt
-Version:	0.8.9
+Version:	0.8.10
 Release:		1
-License:	BSD
+License:	BSD-3-Clause
 Group:	Sound
 Url:		https://lib.openmpt.org/libopenmpt/
 Source0:	https://lib.openmpt.org/files/libopenmpt/src/%{name}-%{version}+release.autotools.tar.gz
 Source100:	libopenmpt.rpmlintrc
 # This one needs to be rediffed at every version update
-Patch0:		libopenmpt-0.8.9-drop-release.autotools-from-package-version.patch
-BuildRequires:		autoconf
-BuildRequires:		automake
-BuildRequires:		chrpath
-BuildRequires:		doxygen
-BuildRequires:		graphviz
-BuildRequires:		libtool-base
-BuildRequires:		make
-BuildRequires:		slibtool
-BuildRequires:		pkgconfig(alsa)
-BuildRequires:		pkgconfig(flac) >= 1.3.0
-BuildRequires:		pkgconfig(libmpg123) >= 1.14.0
-BuildRequires:		pkgconfig(libpulse)
-BuildRequires:		pkgconfig(ogg)
-BuildRequires:		pkgconfig(portaudio-2.0)
-BuildRequires:		pkgconfig(portaudiocpp)
-BuildRequires:		pkgconfig(sdl2) >= 2.0.4
-BuildRequires:		pkgconfig(sndfile)
-BuildRequires:		pkgconfig(vorbis)
-BuildRequires:		pkgconfig(vorbisfile)
-BuildRequires:		pkgconfig(zlib)
+Patch0:		libopenmpt-0.8.10-drop-release.autotools-from-package-version.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	chrpath
+BuildRequires:	doxygen
+BuildRequires:	graphviz
+BuildRequires:	libtool-base
+BuildRequires:	make
+BuildRequires:	slibtool
+BuildRequires:	pkgconfig(alsa)
+BuildRequires:	pkgconfig(flac) >= 1.3.0
+BuildRequires:	pkgconfig(libmpg123) >= 1.14.0
+BuildRequires:	pkgconfig(libpulse)
+BuildRequires:	pkgconfig(ogg)
+BuildRequires:	pkgconfig(portaudio-2.0)
+BuildRequires:	pkgconfig(portaudiocpp)
+BuildRequires:	pkgconfig(sdl2) >= 2.0.4
+BuildRequires:	pkgconfig(sndfile)
+BuildRequires:	pkgconfig(vorbis)
+BuildRequires:	pkgconfig(vorbisfile)
+BuildRequires:	pkgconfig(zlib)
 
 %description
 This is a cross-platform C++ and C library to decode tracked music (MOD) files
@@ -91,7 +91,7 @@ Files needed when building software using %{libname}.
 #-----------------------------------------------------------------------------
 
 %prep
-%autosetup -p1 -n libopenmpt-0.8.9+release.autotools
+%autosetup -p1 -n %{name}-%{version}+release.autotools
 
 # Fix EOL
 sed -i 's/\r$//' LICENSE
