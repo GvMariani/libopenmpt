@@ -4,15 +4,15 @@
 
 Summary:	A C/C++ library to decode tracker music module (MOD) files
 Name:	libopenmpt
-Version:	0.8.10
-Release:		1
+Version:	0.8.11
+Release:	1
 License:	BSD-3-Clause
 Group:	Sound
 Url:		https://lib.openmpt.org/libopenmpt/
 Source0:	https://lib.openmpt.org/files/libopenmpt/src/%{name}-%{version}+release.autotools.tar.gz
 Source100:	libopenmpt.rpmlintrc
 # This one needs to be rediffed at every version update
-Patch0:		libopenmpt-0.8.10-drop-release.autotools-from-package-version.patch
+Patch0:		libopenmpt-0.8.11-drop-release.autotools-from-package-version.patch
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	chrpath
